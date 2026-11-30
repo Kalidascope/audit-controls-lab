@@ -1,0 +1,6 @@
+Test 3: delete main
+Date: 2026-11-30
+Action: ran git push origin --delete main
+Result: rejected by GitHub
+GitHub response:
+(replace this line and the next with the remote: and ! lines your terminal printed)
